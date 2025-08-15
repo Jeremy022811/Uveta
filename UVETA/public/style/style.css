@@ -1,0 +1,399 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fondo general */
+body {
+  background-color: #000;
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Logo */
+.logo {
+  width: 150px;
+  margin: 20px;
+  height: auto;
+}
+
+/* Navegación */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #808080;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #fff;
+}
+
+/* Menú hamburguesa */
+.menu-icon {
+  display: block;
+  font-size: 30px;
+  color: #808080;
+  cursor: pointer;
+}
+
+/* Icono de usuario */
+.user-icon {
+  font-size: 24px;
+  color: #808080;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+/* Menús desplegables */
+.hamburger-menu,
+.user-menu {
+  display: none;
+  position: absolute;
+  top: 60px;
+  right: 40px;
+  background-color: #3b393975; /* rosado vibrante */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  flex-direction: column;
+  min-width: 160px;
+}
+
+.hamburger-menu a,
+.user-menu a {
+  padding: 12px 16px;
+  color: white;
+  text-decoration: none;
+  display: block;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.hamburger-menu a:hover,
+.user-menu a:hover {
+  background-color: #808080; /* rosado oscuro */
+}
+
+.hamburger-menu.show,
+.user-menu.show {
+  display: flex;
+}
+
+/* Sección principal */
+.hero {
+  position: relative;
+  min-height: 80vh;
+  padding: 80px 50px;
+  overflow: hidden;
+}
+
+/* Texto de bienvenida */
+.texto-bienvenida h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.texto-bienvenida p {
+  font-size: 1.3rem;
+  max-width: 600px;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+/* Botón principal */
+.btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background-color: #80808011;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #80808000;
+  transform: scale(1.05);
+}
+
+/* Controles decorativos */
+.control1 {
+  top: 30px;
+  left: 35%;
+  background-image: url('../images/ControlG1.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 150px;
+}
+
+.control2 {
+  bottom: 20px;
+  left: 25%;
+  background-image: url('../images/ControlG2.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 150px;
+}
+
+.ctrl-2 {
+  top: 10%;
+  right: 5%;
+  background-image: url('../images/ControlG4.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 150px;
+}
+
+.ctrl-3 {
+  bottom: 120px;
+  right: 26%;
+  background-image: url('../images/ControlG5.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 150px;
+}
+
+.control,
+.controller {
+  position: absolute;
+  width: 200px;
+  opacity: 0.6;
+  filter: drop-shadow(0 0 10px #808080);
+  animation: flotar 5s ease-in-out infinite;
+  transition: transform 0.3s ease;
+}
+
+.control:hover,
+.controller:hover {
+  transform: rotate(8deg) scale(1.1);
+}
+
+/* Posiciones individuales */
+.control1 {
+  top: 30px;
+  left: 35%;
+}
+
+.control2 {
+  bottom: 20px;
+  left: 25%;
+}
+
+
+.ctrl-2 {
+  top: 10%;
+  right: 5%;
+}
+
+.ctrl-3 {
+  bottom: 120px;
+  right: 26%;
+}
+
+/* Animación flotante */
+@keyframes flotar {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* Responsive básico */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: black;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 100%;
+    padding: 20px;
+    z-index: 100;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hero {
+    padding: 60px 20px;
+  }
+
+  .texto-bienvenida h1 {
+    font-size: 2.5rem;
+  }
+
+  .texto-bienvenida p {
+    font-size: 1.1rem;
+  }
+
+  .control,
+  .controller {
+    width: 120px;
+  }
+}
+
+#prin{
+  margin-left: 30px;
+}
+
+/* Panel de colores */
+/* --- Panel de colores --- */
+
+
+.color-panel {
+  display: none;
+  position: absolute;
+  top: 490%; /* justo debajo del enlace "Tema" */
+  left: 0;
+  background: #3b393975;
+  padding: 10px;
+  border-radius: 8px;
+  flex-direction: row;
+  gap: 10px;
+  z-index: 2000;
+  margin-left: 225px;
+  }
+
+.color-panel.show {
+  display: flex;
+}
+
+.color-option {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid white;
+}
+
+/* --- Controles decorativos --- */
+.control,
+.controller {
+  position: absolute;
+  width: 200px;
+  opacity: 0.6;
+  filter: drop-shadow(0 0 10px #808080);
+  animation: flotar 5s ease-in-out infinite;
+  transition: transform 0.3s ease;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  pointer-events: none; /* no bloquean clics */
+}
+
+.control1 { top: 30px; left: 35%; }
+.control2 { bottom: 20px; left: 25%; }
+.ctrl-2 { top: 10%; right: 5%; }
+.ctrl-3 { bottom: 120px; right: 26%; }
+
+
+/* --- Temas --- */
+.theme-dark {
+  background-color: #000;
+  color: white;
+}
+.theme-dark .nav-links a,
+.theme-dark .menu-icon,
+.theme-dark .user-icon { color: #808080; }
+.theme-dark .nav-links a:hover { color: white; }
+.theme-dark .control1 { background-image: url('../images/ControlG1.png'); width: 176px; left:482px}
+.theme-dark .control2 { background-image: url('../images/ControlG2.png'); width: 176px; left:347px}
+.theme-dark .ctrl-2 { background-image: url('../images/ControlG4.png'); width: 176px;  left:1092px}
+.theme-dark .ctrl-3 { background-image: url('../images/ControlG5.png'); width: 176px;  left:810px}
+
+.theme-light {
+  background-color: white;
+  color: black;
+}
+.theme-light .nav-links a,
+.theme-light .btn {color:black}
+.theme-light .btn {background-color:rgb(179, 177, 177)}
+.theme-light .menu-icon,z
+.theme-light .user-icon { color: black; }
+.theme-light .nav-links a:hover { color: #555555; }
+.theme-light .control1 { background-image: url('../images/control_negro.png'); }
+.theme-light .control1 {width: 180px;}
+.theme-light .control2 { background-image: url('../images/control_negro.png'); }
+.theme-light .control1 {
+  width: 200px;
+  
+  
+}
+.theme-light .ctrl-2 { background-image: url('../images/control_negro.png'); }
+.theme-light .control1 {width: 200px;}
+.theme-light .ctrl-3 { background-image: url('../images/control_negro.png'); }
+.theme-light .control1 {width: 200px;}
+
+.theme-red {
+  background-color: #2b0000;
+  color: #eca9a9;
+}
+.theme-red .logo{ width: 139px; margin: 25.3px;}
+.theme-red .nav-links a,
+.theme-red .menu-icon,
+.theme-red .user-icon { color: #da8282; }
+.theme-red .nav-links a:hover { color: #ffcccc; }
+.theme-red .control1 { background-image: url('../images/control_rojo.png'); width: 186px; left:477px}
+.theme-red .control2 { background-image: url('../images/control_rojo.png'); width: 186px; left:342px}
+.theme-red .ctrl-2 { background-image: url('../images/control_rojo.png'); width: 186px;  left:1087px}
+.theme-red .ctrl-3 { background-image: url('../images/control_rojo.png'); width: 186px;  left:805px}
+
+.theme-blue {
+  background-color: #0c358f;
+  color: #5289d1;
+}
+.theme-blue .logo{ width: 139px; margin: 25.3px;}
+.theme-blue .nav-links a,
+.theme-blue .menu-icon,
+.theme-blue .user-icon { color: #297ea5; }
+.theme-blue .nav-links a:hover { color: #1322a5; }
+.theme-blue .control1 { background-image: url('../images/control_blue.png'); width: 172px; left:482px; margin-top: -5px}
+.theme-blue .control2 { background-image: url('../images/control_blue.png'); width: 172px; left:348px; top:310px}
+.theme-blue .ctrl-2 { background-image: url('../images/control_blue.png'); width: 172px;  left:1093px; top:40px}
+.theme-blue .ctrl-3 { background-image: url('../images/control_blue.png'); width: 172px;  left:811px; top:210px;}
+
+.theme-purple {
+  background-color: #ad19b3;
+  color: #e67bd4;
+}
+.theme-purple .logo{ width: 139px; margin: 25.3px;}
+.theme-purple .nav-links a,
+.theme-purple .menu-icon,
+.theme-purple .user-icon { color: #e986d3; }
+.theme-purple .nav-links a:hover { color: #b45e5e; }
+.theme-purple .control1 { background-image: url('../images/control_morado.png'); width: 186px; left:477px}
+.theme-purple .control2 { background-image: url('../images/control_morado.png'); width: 186px; left:342px}
+.theme-purple .ctrl-2 { background-image: url('../images/control_morado.png'); width: 186px;  left:1087px}
+.theme-purple .ctrl-3 { background-image: url('../images/control_morado.png'); width: 186px;  left:805px}

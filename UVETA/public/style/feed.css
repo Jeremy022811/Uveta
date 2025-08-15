@@ -1,0 +1,148 @@
+/* Fondo y fuente */
+body {
+  background-color: #000;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+
+/* Encabezado */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+  background-color: #111;
+}
+
+.logo {
+  width: 150px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #aaa;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+/* Contenedor del feed */
+.feed-container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 0 10px;
+}
+
+/* Crear publicación */
+.create-post {
+  background: #1a1a1a;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.create-post textarea {
+  width: 100%;
+  height: 60px;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  resize: none;
+  font-size: 14px;
+}
+
+.create-post input[type="file"] {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.create-post button {
+  padding: 8px 15px;
+  border: none;
+  background: #8080803f;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.create-post button:hover {
+  background: #808080;
+}
+
+/* Publicación */
+.post {
+  background: #1a1a1a;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.post img, .post video {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+/* Reacciones y comentarios */
+.reactions {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.reactions button {
+  background: transparent;
+  border: none;
+  color: #aaa;
+  cursor: pointer;
+}
+
+.reactions button:hover {
+  color: white;
+}
+
+/* Caja de comentarios */
+.comments {
+  margin-top: 10px;
+}
+
+.comment {
+  font-size: 14px;
+  padding: 5px 0;
+  border-bottom: 1px solid #333;
+}
+
+.add-comment {
+  display: flex;
+  margin-top: 8px;
+}
+
+.add-comment input {
+  flex: 1;
+  padding: 6px;
+  border-radius: 5px 0 0 5px;
+  border: none;
+}
+
+.add-comment button {
+  padding: 6px 10px;
+  border: none;
+  background: #444;
+  color: white;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+}
+
+.add-comment button:hover {
+  background: #666;
+}

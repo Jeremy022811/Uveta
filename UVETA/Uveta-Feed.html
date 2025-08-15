@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uveta - Feed</title>
+  <link rel="stylesheet" href="./public/style/feed.css">
+</head>
+<body>
+
+<header>
+  <img src="./public/images/LogoG.png" alt="Logo Uveta" class="logo" />
+  <nav>
+    <ul class="nav-links">
+      <li><a href="./Uveta.html">Inicio</a></li>
+      <li><a href="#">Tienda</a></li>
+      <li><a href="#">Seguridad</a></li>
+      <li><a href="#">Soporte</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="feed-container">
+
+  <!-- Formulario para crear publicación -->
+  <section class="create-post">
+    <textarea id="postText" placeholder="¿Qué estás pensando?"></textarea>
+    <input type="file" id="postMedia" accept="image/*,video/*">
+    <button id="postBtn">Publicar</button>
+  </section>
+
+  <!-- Lista de publicaciones -->
+  <section id="postsList"></section>
+
+</main>
+
+<script src="./public/script/feed.js"></script>
+</body>
+</html>
